@@ -12,6 +12,7 @@ description: 从可编辑3D模型、材质及骨骼动作制作固定机位的�
 读取项目入口、资源/动作/光照/阶段验收规范及已有专项契约。记录源模型、角色、目标风格、所需动作/方向、显示尺寸与画布、地面或安装锚点、允许镜像关系、渲染器和材质版本、输出位置与当前授权。参数来自项目或批准记录，不套用本次样板的数值。
 
 - 导入、缺图和骨骼整理：读[模型与材质](references/model-material.md)。
+- 源游戏效果还原、阵营色或交付可操作查看器：读[源效果、阵营色与查看器](references/team-color-and-viewer.md)。
 - 新机位、尺度或锚点：读[几何与定标](references/geometry.md)。
 - 动作选择、渲染或材质动作回归：读[动作与渲染](references/motion-render.md)。
 - PNG、JSON、图集及工程落地：读[交付与验证](references/delivery.md)。

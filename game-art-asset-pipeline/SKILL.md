@@ -60,6 +60,16 @@ artifacts and stop at every required approval gate.
 - Request one review artifact per approval stage; a deliberately requested sheet
   can contain its declared views/series. Preserve all existing approval gates.
 
+## Reference-guided local edits
+
+- Assign each input a role: edit target, approved shape/camera, rendering quality/style, or local structure. Preserve approved attributes independently; a local reference does not authorize borrowing its whole body or camera.
+- Grayscale alone removes color, not approved rendering quality. Use simplified linework or tonal blocking only when the current review explicitly calls for it; do not silently downgrade bevels, materials and lighting.
+- Specify the editable region, attachment transition and preserved parts. Resolve conflicts between local proportions and available space before generation instead of piling contradictory instructions into a prompt. Do not claim untouched pixels when the tool redraws surrounding content.
+- Restart from the appropriate approved source when a candidate drifts. Reuse only the approved local portion of a rejected overall design. Repeated failures call for changed references or a suitable local-edit/geometric aid, not merely stronger wording; 3D is optional.
+- Before delivery compare silhouette, axis/end-plane alignment, occlusion, attachment, rendering quality and outside-region drift. Check detail and intended display scale as relevant to the stage. Reject obvious violations before asking the user; model output and prompt assertions are not verification.
+- Record actual inputs/roles, requested change, candidate and remaining deviations. Retaining a visual concept does not approve production geometry, anchors or integration. Do not attribute improvements to leaving a Skill or changing model versions without evidence; tool names are not model-version evidence.
+
+
 ## Enforce approval gates
 
 For a series or progression, use these gates:

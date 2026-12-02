@@ -87,6 +87,7 @@ standalone frame-animation generation/export workflow.
 
 ## Build and release existing projects
 
-Use the sibling `game-build-release` Skill for platform builds, content updates and deployment. Read `docs/构建发布规范.md`. This skill still owns template generation and its required Addressables validation. The generator copies the compatibility entry from `../game-build-release/assets`; install both skills from this repository.
+Use the sibling `scripted-game-build-release` Skill for platform builds, content updates and deployment. Read `docs/构建发布规范.md`. This skill still owns template generation and its required Addressables validation. The generator copies the compatibility entry from `../scripted-game-build-release/assets`; install both skills from this repository.
 
-Default generation is WeChat-ready (pinned package dependencies, assembly references, symbol and hot-update assembly settings). Do not switch Unity to WebGL during generation. game-build-release owns target selection and machine-specific HybridCLR preparation; project AppID/CDN are supplied before release. Explicit Standalone remains supported.
+Default generation is WeChat-ready (pinned package dependencies, assembly references, symbol and hot-update assembly settings). Do not switch Unity to WebGL during generation. scripted-game-build-release owns target selection and machine-specific HybridCLR preparation; project AppID/CDN are supplied before release. Explicit Standalone remains supported.
+

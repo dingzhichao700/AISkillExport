@@ -117,11 +117,11 @@ powershell -ExecutionPolicy Bypass -File Tools/Test-GameFrameworkTemplate.ps1
 
 ## 构建发布入口
 
-构建和发布使用 `game-build-release` Skill，先阅读 [docs/构建发布规范.md](docs/构建发布规范.md)。模板生成及回写仍使用 `game-framework-toolchain`。
+构建和发布使用 `scripted-game-build-release` Skill，先阅读 [docs/构建发布规范.md](docs/构建发布规范.md)。模板生成及回写仍使用 `game-framework-toolchain`。
 
 ## 微信构建就绪基线
 
-默认模板携带锁定的微信 SDK/HybridCLR 依赖、编译宏、程序集引用和 Login/Main 热更新配置。生成器不切换 WebGL；目标切换与本机 HybridCLR 运行时安装由 game-build-release 在实际构建阶段负责。项目 AppID/CDN 留空等待工程配置；不回写案例底座版本、DLL、AOT 或 HybridCLRData。显式 Standalone 导出仍关闭微信策略。
+默认模板携带锁定的微信 SDK/HybridCLR 依赖、编译宏、程序集引用和 Login/Main 热更新配置。生成器不切换 WebGL；目标切换与本机 HybridCLR 运行时安装由 scripted-game-build-release 在实际构建阶段负责。项目 AppID/CDN 留空等待工程配置；不回写案例底座版本、DLL、AOT 或 HybridCLRData。显式 Standalone 导出仍关闭微信策略。
 
 涉及当前帧阴影、投影锚点、镜像、离地位移或联合剔除时，读取[帧阴影组件规范](docs/帧阴影组件规范.md)。
 
@@ -131,3 +131,4 @@ powershell -ExecutionPolicy Bypass -File Tools/Test-GameFrameworkTemplate.ps1
 涉及公共瞬时提示、被动UI宿主或ResourcePresentation资源策略时，读取[公共滚动提示与资源策略](docs/公共滚动提示与资源策略.md)，保留持续状态说明与需要选择的确认框。
 
 涉及微信启动页、背景或进度条主题及其导出时，读取[微信启动页主题规范](docs/微信启动页主题规范.md)。
+

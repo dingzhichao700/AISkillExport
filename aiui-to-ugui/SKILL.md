@@ -37,6 +37,12 @@ for the named elements; layout approval alone does not authorize that exception.
 
 ## Start a run
 
+Read the project's UI art handoff for the target screen and its existing shared
+asset/component catalog before choosing or creating artwork. Follow the project's
+source-versus-library authority and review any material visual mismatch before
+substituting a shared asset. Keep project paths, asset inventories and display
+parameters in project-owned documentation rather than this Skill.
+
 For design dimensions, full-screen layout, safeContent, device safe areas or mini-game menu avoidance, read [references/viewport-safe-area.md](references/viewport-safe-area.md). Use project-owned dimensions and orientation; no sample resolution is a universal default.
 
 
@@ -149,6 +155,7 @@ After an approved Prefab, UIBinder, and member set exist, continue with
 `references/unity-view-integration.md` when the UI needs runtime behavior.
 
 - Wire buttons, tabs, keyboard input, view-local state, events, and display refresh.
+- When configuring fixed text in Unity, use the project's existing text source when applicable. See [fixed text sources](references/unity-view-integration.md#fixed-text-sources).
 - Call business APIs and render their results; do not reproduce business rules in a Panel or View.
 - Treat gameplay state, eligibility, rewards, costs, persistence, and business
   configuration as owned by `game-feature-logic`.
@@ -227,6 +234,7 @@ Report:
 
 - stage completed;
 - artifacts created or changed;
+- shared references reused, actual new assets or scoped exceptions, and their displayed result;
 - validation performed and unresolved deviations;
 - approval or input required for the next stage.
 

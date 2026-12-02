@@ -34,7 +34,7 @@ def digest(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 def config_path():
     explicit=os.environ.get('GAME_BUILD_RELEASE_MACHINE_CONFIG')
-    return Path(explicit) if explicit else Path(os.environ.get('LOCALAPPDATA',Path.home()/'.local/share'))/'GameBuildTools/game-build-release/machine.json'
+    return Path(explicit) if explicit else Path(os.environ.get('LOCALAPPDATA',Path.home()/'.local/share'))/'GameBuildTools/scripted-game-build-release/machine.json'
 
 def settings(project):
     project=Path(project).resolve();path=config_path()

@@ -35,6 +35,8 @@ exists, reproduce the established local convention only when it is
 unambiguous. Do not introduce a package, reflection framework, naming protocol,
 or editor extension without explicit approval.
 
+During Unity setup, a fixed label that refreshes through its own [text source component](unity-view-integration.md#fixed-text-sources) only needs a UIBinder member if view code also controls that label.
+
 ## Initialize the binding
 
 1. Derive the class name exactly from the Prefab name.

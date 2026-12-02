@@ -11,7 +11,7 @@ Current skills:
 - `game-art-asset-pipeline`
 - `game-feature-logic`
 - `game-framework-toolchain`
-- `game-build-release`
+- `scripted-game-build-release`（脚本化构建、Unity导出、内容热更新与发布；自包含代码及规则，项目环境外置）
 - `character-animation-pipeline`
 - `unit-3d-frame-animation`
 - `unity-2d-skin-animation`

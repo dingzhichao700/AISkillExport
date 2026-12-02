@@ -23,7 +23,7 @@ COSCLI 统一位于技能仓库 `ThirdParty/COSCLI`；原始密钥和加密配�
 执行顺序：
 
 1. 按微信流程完成 generate、export，检查同一 requestId 成功。运行 validate_release.py 并归档底座、源码状态、AOT、桥接和包体。
-2. `python scripts/publish_cos.py --project <工程> --coscli <程序> --cos-config <配置> --action stage`。只上传候选引用的版本资源及 Bundle；先比较远端 SHA256，相同复用，不同拒绝覆盖；新文件使用禁止覆盖上传，再以匿名 HTTPS 下载比对。
+2. `python scripts/project/publish_cos.py --project <工程> --coscli <程序> --cos-config <配置> --action stage`。只上传候选引用的版本资源及 Bundle；先比较远端 SHA256，相同复用，不同拒绝覆盖；新文件使用禁止覆盖上传，再以匿名 HTTPS 下载比对。
 3. 候选完整核验后执行 Invoke-GameBuild.ps1 的 publish-local，并执行 validate_release.py --published。
 4. 同样参数运行 `--action activate`。再次核验不可变资源后更新本底座 current，最后合并发布 bootstrap，保留其他底座映射。指针使用禁止缓存策略；不可变资源使用一年缓存。
 5. `--action verify` 可只读复查远端完整资源和当前映射。收据存放工程根 `build/archives/<base>/content/<release>/receipts/cos-*.json`，脚本输出实际路径，交付记录引用该路径；不再向build根层平铺版本收据。根层只保留当前交付入口，既有根层收据迁移须保哈希和旧新映射，历史日志不盲目替换；包含文件哈希，不包含凭证。
@@ -56,3 +56,4 @@ COS可使用用户指定的本地共享根目录，每个项目独占 `<共享�
 ## 远端校验复用（2026-11-18）
 
 资源校验最多4路并行。stage仍逐文件完整下载计算SHA256；activate只消费同一事务账本哈希锚定的stage收据，候选选择与本地哈希不变、强ETag有效时发送If-None-Match条件GET。仅COS返回304且强ETag一致才复用已验字节；响应200完整SHA256校验，缺失/不匹配中止，缺ETag或收据不可信则完整下载，不按文件名、时间戳或ETag当作SHA256。verify仍全量下载。指针基线检查、current/bootstrap回读及其他底座映射保护不变。收据记录下载字节、完整下载数、条件复用数、并发数及耗时。只在本事务内复用，不引入跨版本信任缓存。接口依据：https://cloud.tencent.com/document/api/436/7753 。
+

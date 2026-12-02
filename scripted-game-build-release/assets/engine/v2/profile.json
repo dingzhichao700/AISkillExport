@@ -1,0 +1,9 @@
+{
+  "unityVersion": "2022.3.62f3",
+  "hybridclrUnityCommit": "fd32708e7f5106f0ffa375bcfe43342ee594c1e5",
+  "dotnetRuntime": "8.0.34",
+  "platform": "WeChat",
+  "developmentBuild": false,
+  "environment": "test",
+  "storage": "existing Starfront/svn-pipeline-r1 namespace"
+}

@@ -435,8 +435,8 @@ try {
     & (Join-Path $PSScriptRoot 'Set-GameFrameworkPlatform.ps1') @platformArgs
     Ensure-Directory (Join-Path $StageProjectRoot 'Tools')
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'Set-GameFrameworkPlatform.ps1') -Destination (Join-Path $StageProjectRoot 'Tools')
-    $releaseWrapper = Join-Path $RepoRoot '../game-build-release/assets/Build-WeChatHotUpdate.ps1'
-    if (!(Test-Path -LiteralPath $releaseWrapper)) { throw 'Missing sibling game-build-release skill.' }
+    $releaseWrapper = Join-Path $RepoRoot '../scripted-game-build-release/assets/Build-WeChatHotUpdate.ps1'
+    if (!(Test-Path -LiteralPath $releaseWrapper)) { throw 'Missing sibling scripted-game-build-release skill.' }
     Copy-Item -LiteralPath $releaseWrapper -Destination (Join-Path $StageProjectRoot 'Tools')
 
     $script:UnityEditorPath = Resolve-UnityEditor -ExplicitPath $UnityEditor

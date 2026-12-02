@@ -1,0 +1,4 @@
+interface:
+  display_name: "脚本化游戏构建与发布"
+  short_description: "独立维护项目构建、底座导出、内容热更新与发布，复用有效产物并核对交付证据"
+  default_prompt: "使用 $scripted-game-build-release 按项目配置执行或检查脚本化构建与热更新。"

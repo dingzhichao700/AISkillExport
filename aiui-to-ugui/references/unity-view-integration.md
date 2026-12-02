@@ -37,6 +37,10 @@ persist gameplay data. Request those capabilities from `game-feature-logic`.
   semantic-anchor alignment but no mode is declared, prompt the user to confirm it as
   needed. Apply the decision to the entire replaceable resource family.
 
+## Fixed text sources
+
+When configuring or updating a fixed label in Unity, use the target project's existing localization component or equivalent if the label is in scope. Reuse a defined key when available and keep the project-approved fallback. Verify the preview and runtime display supported by the project. Early design and Figma handoff can continue to use editable sample text.
+
 ## Code structure
 
 - Keep View and UI Item classes under the feature module's `view/` directory.

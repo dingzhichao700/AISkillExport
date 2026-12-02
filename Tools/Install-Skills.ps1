@@ -18,7 +18,7 @@ $skillNames = @(
     "game-art-asset-pipeline",
     "game-feature-logic",
     "game-framework-toolchain",
-    "game-build-release",
+    "scripted-game-build-release",
     "character-animation-pipeline",
     "unit-3d-frame-animation",
     "unity-2d-skin-animation",
