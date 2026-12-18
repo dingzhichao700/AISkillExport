@@ -12,3 +12,7 @@
 - 当前有效材质源style-reskin-v7/Marauder-cylinder-steel-v7.blend；预览和序列style-motion-v7；图集与备份game-import-v7。
 - 8组PNG/JSON已替换Assets/Art/frameAnimation/scene/Colonial/MarauderPreview，保留meta及Addressables；当轮UI并行开发，未触发Unity刷新或实战。接续必须重新检查当前导入/编辑器状态，不把该历史快照当live状态。
 - 现有测试fixture：Assets/Editor/MarauderGamePreviewValidation.cs及MarauderCombatPreviewValidation.cs；正式业务映射不是本轮成果。攻击约2167ms与测试技能400ms流程不匹配，曾截断至约11–12帧；应由游戏业务任务处理。
+
+## 异星军团战场 3D 转 2D 预览
+
+主文件随 Skill 共享，位于 [assets/stararmy-preview](../assets/stararmy-preview)。直接在 Blender 4.5 中打开该目录的「异星军团-战场3D转2D预览.blend」。PreviewControls.py 已内嵌且勾选注册。此文件来源可信时，在安全提示中点「允许执行」，右侧会展开「战场预览」，无需勾选「永久允许执行脚本」。点「忽略」时，右侧固定的修改器仍可调整聚焦、缩放和五栋模型的尺寸、朝向、倾角。两处共用同一组参数。[配套文件](../assets/stararmy-support)包含兼容启动用的 CMD、控制脚本和格内定位 JSON。允许执行内嵌脚本时，保存主文件会在这里更新定位数据和 Blender 保存版本。维护脚本时同步内嵌文本与配套目录的源文件，复核直接打开和重新加载两种情况。工作区同名旧文件只作历史备份。当前项目包含 1004 全图、五栋建筑及独立 PNG 阴影。

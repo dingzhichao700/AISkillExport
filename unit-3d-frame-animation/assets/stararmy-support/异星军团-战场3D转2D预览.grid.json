@@ -1,0 +1,2741 @@
+{
+  "schema": "stararmy.grid.1",
+  "sceneId": 1004,
+  "units": "px from bound cell center: +x right, +y down",
+  "anchorConvention": "top-left pixel anchor, bottom-left normalized Unity pivot",
+  "grid": {
+    "originPx": [
+      1072.75,
+      1233.28
+    ],
+    "pitchPx": [
+      108.55,
+      50.237
+    ],
+    "sizePx": [
+      2253,
+      2442
+    ],
+    "pixelsPerUnit": 51.42857142857143,
+    "cells": [
+      {
+        "id": 1004001,
+        "q": -5,
+        "k": -15
+      },
+      {
+        "id": 1004002,
+        "q": -5,
+        "k": -13
+      },
+      {
+        "id": 1004003,
+        "q": -5,
+        "k": -11
+      },
+      {
+        "id": 1004004,
+        "q": -5,
+        "k": -9
+      },
+      {
+        "id": 1004005,
+        "q": -5,
+        "k": -7
+      },
+      {
+        "id": 1004006,
+        "q": -5,
+        "k": -5
+      },
+      {
+        "id": 1004007,
+        "q": -5,
+        "k": -3
+      },
+      {
+        "id": 1004008,
+        "q": -5,
+        "k": -1
+      },
+      {
+        "id": 1004009,
+        "q": -5,
+        "k": 1
+      },
+      {
+        "id": 1004010,
+        "q": -5,
+        "k": 3
+      },
+      {
+        "id": 1004011,
+        "q": -5,
+        "k": 5
+      },
+      {
+        "id": 1004012,
+        "q": -5,
+        "k": 7
+      },
+      {
+        "id": 1004013,
+        "q": -5,
+        "k": 9
+      },
+      {
+        "id": 1004014,
+        "q": -5,
+        "k": 11
+      },
+      {
+        "id": 1004015,
+        "q": -5,
+        "k": 13
+      },
+      {
+        "id": 1004016,
+        "q": -5,
+        "k": 15
+      },
+      {
+        "id": 1004017,
+        "q": -4,
+        "k": -14
+      },
+      {
+        "id": 1004018,
+        "q": -4,
+        "k": -12
+      },
+      {
+        "id": 1004019,
+        "q": -4,
+        "k": -10
+      },
+      {
+        "id": 1004020,
+        "q": -4,
+        "k": -8
+      },
+      {
+        "id": 1004021,
+        "q": -4,
+        "k": -6
+      },
+      {
+        "id": 1004022,
+        "q": -4,
+        "k": -4
+      },
+      {
+        "id": 1004023,
+        "q": -4,
+        "k": -2
+      },
+      {
+        "id": 1004024,
+        "q": -4,
+        "k": 0
+      },
+      {
+        "id": 1004025,
+        "q": -4,
+        "k": 2
+      },
+      {
+        "id": 1004026,
+        "q": -4,
+        "k": 4
+      },
+      {
+        "id": 1004027,
+        "q": -4,
+        "k": 6
+      },
+      {
+        "id": 1004028,
+        "q": -4,
+        "k": 8
+      },
+      {
+        "id": 1004029,
+        "q": -4,
+        "k": 10
+      },
+      {
+        "id": 1004030,
+        "q": -4,
+        "k": 12
+      },
+      {
+        "id": 1004031,
+        "q": -4,
+        "k": 14
+      },
+      {
+        "id": 1004032,
+        "q": -3,
+        "k": -15
+      },
+      {
+        "id": 1004033,
+        "q": -3,
+        "k": -13
+      },
+      {
+        "id": 1004034,
+        "q": -3,
+        "k": -11
+      },
+      {
+        "id": 1004035,
+        "q": -3,
+        "k": -9
+      },
+      {
+        "id": 1004036,
+        "q": -3,
+        "k": -7
+      },
+      {
+        "id": 1004037,
+        "q": -3,
+        "k": -5
+      },
+      {
+        "id": 1004038,
+        "q": -3,
+        "k": -3
+      },
+      {
+        "id": 1004039,
+        "q": -3,
+        "k": -1
+      },
+      {
+        "id": 1004040,
+        "q": -3,
+        "k": 1
+      },
+      {
+        "id": 1004041,
+        "q": -3,
+        "k": 3
+      },
+      {
+        "id": 1004042,
+        "q": -3,
+        "k": 5
+      },
+      {
+        "id": 1004043,
+        "q": -3,
+        "k": 7
+      },
+      {
+        "id": 1004044,
+        "q": -3,
+        "k": 9
+      },
+      {
+        "id": 1004045,
+        "q": -3,
+        "k": 11
+      },
+      {
+        "id": 1004046,
+        "q": -3,
+        "k": 13
+      },
+      {
+        "id": 1004047,
+        "q": -3,
+        "k": 15
+      },
+      {
+        "id": 1004048,
+        "q": -2,
+        "k": -14
+      },
+      {
+        "id": 1004049,
+        "q": -2,
+        "k": -12
+      },
+      {
+        "id": 1004050,
+        "q": -2,
+        "k": -10
+      },
+      {
+        "id": 1004051,
+        "q": -2,
+        "k": -8
+      },
+      {
+        "id": 1004052,
+        "q": -2,
+        "k": -6
+      },
+      {
+        "id": 1004053,
+        "q": -2,
+        "k": -4
+      },
+      {
+        "id": 1004054,
+        "q": -2,
+        "k": -2
+      },
+      {
+        "id": 1004055,
+        "q": -2,
+        "k": 0
+      },
+      {
+        "id": 1004056,
+        "q": -2,
+        "k": 2
+      },
+      {
+        "id": 1004057,
+        "q": -2,
+        "k": 4
+      },
+      {
+        "id": 1004058,
+        "q": -2,
+        "k": 6
+      },
+      {
+        "id": 1004059,
+        "q": -2,
+        "k": 8
+      },
+      {
+        "id": 1004060,
+        "q": -2,
+        "k": 10
+      },
+      {
+        "id": 1004061,
+        "q": -2,
+        "k": 12
+      },
+      {
+        "id": 1004062,
+        "q": -2,
+        "k": 14
+      },
+      {
+        "id": 1004063,
+        "q": -1,
+        "k": -15
+      },
+      {
+        "id": 1004064,
+        "q": -1,
+        "k": -13
+      },
+      {
+        "id": 1004065,
+        "q": -1,
+        "k": -11
+      },
+      {
+        "id": 1004066,
+        "q": -1,
+        "k": -9
+      },
+      {
+        "id": 1004067,
+        "q": -1,
+        "k": -7
+      },
+      {
+        "id": 1004068,
+        "q": -1,
+        "k": -5
+      },
+      {
+        "id": 1004069,
+        "q": -1,
+        "k": -3
+      },
+      {
+        "id": 1004070,
+        "q": -1,
+        "k": -1
+      },
+      {
+        "id": 1004071,
+        "q": -1,
+        "k": 1
+      },
+      {
+        "id": 1004072,
+        "q": -1,
+        "k": 3
+      },
+      {
+        "id": 1004073,
+        "q": -1,
+        "k": 5
+      },
+      {
+        "id": 1004074,
+        "q": -1,
+        "k": 7
+      },
+      {
+        "id": 1004075,
+        "q": -1,
+        "k": 9
+      },
+      {
+        "id": 1004076,
+        "q": -1,
+        "k": 11
+      },
+      {
+        "id": 1004077,
+        "q": -1,
+        "k": 13
+      },
+      {
+        "id": 1004078,
+        "q": -1,
+        "k": 15
+      },
+      {
+        "id": 1004079,
+        "q": 0,
+        "k": -14
+      },
+      {
+        "id": 1004080,
+        "q": 0,
+        "k": -12
+      },
+      {
+        "id": 1004081,
+        "q": 0,
+        "k": -10
+      },
+      {
+        "id": 1004082,
+        "q": 0,
+        "k": -8
+      },
+      {
+        "id": 1004083,
+        "q": 0,
+        "k": -6
+      },
+      {
+        "id": 1004084,
+        "q": 0,
+        "k": -4
+      },
+      {
+        "id": 1004085,
+        "q": 0,
+        "k": -2
+      },
+      {
+        "id": 1004086,
+        "q": 0,
+        "k": 0
+      },
+      {
+        "id": 1004087,
+        "q": 0,
+        "k": 2
+      },
+      {
+        "id": 1004088,
+        "q": 0,
+        "k": 4
+      },
+      {
+        "id": 1004089,
+        "q": 0,
+        "k": 6
+      },
+      {
+        "id": 1004090,
+        "q": 0,
+        "k": 8
+      },
+      {
+        "id": 1004091,
+        "q": 0,
+        "k": 10
+      },
+      {
+        "id": 1004092,
+        "q": 0,
+        "k": 12
+      },
+      {
+        "id": 1004093,
+        "q": 0,
+        "k": 14
+      },
+      {
+        "id": 1004094,
+        "q": 1,
+        "k": -15
+      },
+      {
+        "id": 1004095,
+        "q": 1,
+        "k": -13
+      },
+      {
+        "id": 1004096,
+        "q": 1,
+        "k": -11
+      },
+      {
+        "id": 1004097,
+        "q": 1,
+        "k": -9
+      },
+      {
+        "id": 1004098,
+        "q": 1,
+        "k": -7
+      },
+      {
+        "id": 1004099,
+        "q": 1,
+        "k": -5
+      },
+      {
+        "id": 1004100,
+        "q": 1,
+        "k": -3
+      },
+      {
+        "id": 1004101,
+        "q": 1,
+        "k": -1
+      },
+      {
+        "id": 1004102,
+        "q": 1,
+        "k": 1
+      },
+      {
+        "id": 1004103,
+        "q": 1,
+        "k": 3
+      },
+      {
+        "id": 1004104,
+        "q": 1,
+        "k": 5
+      },
+      {
+        "id": 1004105,
+        "q": 1,
+        "k": 7
+      },
+      {
+        "id": 1004106,
+        "q": 1,
+        "k": 9
+      },
+      {
+        "id": 1004107,
+        "q": 1,
+        "k": 11
+      },
+      {
+        "id": 1004108,
+        "q": 1,
+        "k": 13
+      },
+      {
+        "id": 1004109,
+        "q": 1,
+        "k": 15
+      },
+      {
+        "id": 1004110,
+        "q": 2,
+        "k": -14
+      },
+      {
+        "id": 1004111,
+        "q": 2,
+        "k": -12
+      },
+      {
+        "id": 1004112,
+        "q": 2,
+        "k": -10
+      },
+      {
+        "id": 1004113,
+        "q": 2,
+        "k": -8
+      },
+      {
+        "id": 1004114,
+        "q": 2,
+        "k": -6
+      },
+      {
+        "id": 1004115,
+        "q": 2,
+        "k": -4
+      },
+      {
+        "id": 1004116,
+        "q": 2,
+        "k": -2
+      },
+      {
+        "id": 1004117,
+        "q": 2,
+        "k": 0
+      },
+      {
+        "id": 1004118,
+        "q": 2,
+        "k": 2
+      },
+      {
+        "id": 1004119,
+        "q": 2,
+        "k": 4
+      },
+      {
+        "id": 1004120,
+        "q": 2,
+        "k": 6
+      },
+      {
+        "id": 1004121,
+        "q": 2,
+        "k": 8
+      },
+      {
+        "id": 1004122,
+        "q": 2,
+        "k": 10
+      },
+      {
+        "id": 1004123,
+        "q": 2,
+        "k": 12
+      },
+      {
+        "id": 1004124,
+        "q": 2,
+        "k": 14
+      },
+      {
+        "id": 1004125,
+        "q": 3,
+        "k": -15
+      },
+      {
+        "id": 1004126,
+        "q": 3,
+        "k": -13
+      },
+      {
+        "id": 1004127,
+        "q": 3,
+        "k": -11
+      },
+      {
+        "id": 1004128,
+        "q": 3,
+        "k": -9
+      },
+      {
+        "id": 1004129,
+        "q": 3,
+        "k": -7
+      },
+      {
+        "id": 1004130,
+        "q": 3,
+        "k": -5
+      },
+      {
+        "id": 1004131,
+        "q": 3,
+        "k": -3
+      },
+      {
+        "id": 1004132,
+        "q": 3,
+        "k": -1
+      },
+      {
+        "id": 1004133,
+        "q": 3,
+        "k": 1
+      },
+      {
+        "id": 1004134,
+        "q": 3,
+        "k": 3
+      },
+      {
+        "id": 1004135,
+        "q": 3,
+        "k": 5
+      },
+      {
+        "id": 1004136,
+        "q": 3,
+        "k": 7
+      },
+      {
+        "id": 1004137,
+        "q": 3,
+        "k": 9
+      },
+      {
+        "id": 1004138,
+        "q": 3,
+        "k": 11
+      },
+      {
+        "id": 1004139,
+        "q": 3,
+        "k": 13
+      },
+      {
+        "id": 1004140,
+        "q": 3,
+        "k": 15
+      },
+      {
+        "id": 1004141,
+        "q": 4,
+        "k": -14
+      },
+      {
+        "id": 1004142,
+        "q": 4,
+        "k": -12
+      },
+      {
+        "id": 1004143,
+        "q": 4,
+        "k": -10
+      },
+      {
+        "id": 1004144,
+        "q": 4,
+        "k": -8
+      },
+      {
+        "id": 1004145,
+        "q": 4,
+        "k": -6
+      },
+      {
+        "id": 1004146,
+        "q": 4,
+        "k": -4
+      },
+      {
+        "id": 1004147,
+        "q": 4,
+        "k": -2
+      },
+      {
+        "id": 1004148,
+        "q": 4,
+        "k": 0
+      },
+      {
+        "id": 1004149,
+        "q": 4,
+        "k": 2
+      },
+      {
+        "id": 1004150,
+        "q": 4,
+        "k": 4
+      },
+      {
+        "id": 1004151,
+        "q": 4,
+        "k": 6
+      },
+      {
+        "id": 1004152,
+        "q": 4,
+        "k": 8
+      },
+      {
+        "id": 1004153,
+        "q": 4,
+        "k": 10
+      },
+      {
+        "id": 1004154,
+        "q": 4,
+        "k": 12
+      },
+      {
+        "id": 1004155,
+        "q": 4,
+        "k": 14
+      },
+      {
+        "id": 1004156,
+        "q": 5,
+        "k": -15
+      },
+      {
+        "id": 1004157,
+        "q": 5,
+        "k": -13
+      },
+      {
+        "id": 1004158,
+        "q": 5,
+        "k": -11
+      },
+      {
+        "id": 1004159,
+        "q": 5,
+        "k": -9
+      },
+      {
+        "id": 1004160,
+        "q": 5,
+        "k": -7
+      },
+      {
+        "id": 1004161,
+        "q": 5,
+        "k": -5
+      },
+      {
+        "id": 1004162,
+        "q": 5,
+        "k": -3
+      },
+      {
+        "id": 1004163,
+        "q": 5,
+        "k": -1
+      },
+      {
+        "id": 1004164,
+        "q": 5,
+        "k": 1
+      },
+      {
+        "id": 1004165,
+        "q": 5,
+        "k": 3
+      },
+      {
+        "id": 1004166,
+        "q": 5,
+        "k": 5
+      },
+      {
+        "id": 1004167,
+        "q": 5,
+        "k": 7
+      },
+      {
+        "id": 1004168,
+        "q": 5,
+        "k": 9
+      },
+      {
+        "id": 1004169,
+        "q": 5,
+        "k": 11
+      },
+      {
+        "id": 1004170,
+        "q": 5,
+        "k": 13
+      },
+      {
+        "id": 1004171,
+        "q": 5,
+        "k": 15
+      }
+    ]
+  },
+  "buildings": {
+    "hq": {
+      "object": "Placement_commandcenter",
+      "label": "基地",
+      "id": 1001,
+      "cellId": 1004091,
+      "q": 0,
+      "k": 10,
+      "cellCenterPx": [
+        1072.75,
+        1735.65
+      ],
+      "offsetPx": [
+        2.0,
+        5.0
+      ],
+      "groundPointPx": [
+        1074.75,
+        1740.65
+      ],
+      "outsideCell": false,
+      "size": 0.6,
+      "headingDeg": 0.0,
+      "tiltDeg": 48.0,
+      "rootEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "matrixWorld": [
+        [
+          0.39196231961250305,
+          0.0,
+          0.0,
+          -1.0062499046325684
+        ],
+        [
+          0.0,
+          0.39196231961250305,
+          0.0,
+          -10.104305267333984
+        ],
+        [
+          0.0,
+          0.0,
+          0.39196231961250305,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "changedFromApproved": false,
+      "needsRerender": false,
+      "sprites": {
+        "body": {
+          "file": "hq.png",
+          "size": [
+            128,
+            110
+          ],
+          "anchorPx": [
+            62.0,
+            62.0
+          ],
+          "unityPivot": [
+            0.484375,
+            0.436363636
+          ],
+          "needsPadding": false
+        },
+        "shadow": {
+          "file": "hq-shadow.png",
+          "size": [
+            160,
+            160
+          ],
+          "anchorPx": [
+            80.0,
+            80.0
+          ],
+          "unityPivot": [
+            0.5,
+            0.5
+          ],
+          "needsPadding": false
+        }
+      },
+      "layout1017": {
+        "scale": 1,
+        "x": 2.0,
+        "y": -7.0,
+        "w": 124,
+        "h": 106
+      }
+    },
+    "turret": {
+      "object": "Placement_missileturret",
+      "label": "防御塔",
+      "id": 1003,
+      "cellId": 1004090,
+      "q": 0,
+      "k": 8,
+      "cellCenterPx": [
+        1072.75,
+        1635.176
+      ],
+      "offsetPx": [
+        0.0,
+        19.0
+      ],
+      "groundPointPx": [
+        1072.75,
+        1654.176
+      ],
+      "outsideCell": false,
+      "size": 1.0,
+      "headingDeg": 0.0,
+      "tiltDeg": 48.0,
+      "rootEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "matrixWorld": [
+        [
+          0.8465816974639893,
+          0.0,
+          0.0,
+          -1.0451388359069824
+        ],
+        [
+          0.0,
+          0.8465816974639893,
+          0.0,
+          -8.422866821289062
+        ],
+        [
+          0.0,
+          0.0,
+          0.8465816974639893,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "changedFromApproved": false,
+      "needsRerender": false,
+      "sprites": {
+        "body": {
+          "file": "turret.png",
+          "size": [
+            70,
+            96
+          ],
+          "anchorPx": [
+            35.0,
+            53.0
+          ],
+          "unityPivot": [
+            0.5,
+            0.447916667
+          ],
+          "needsPadding": false
+        },
+        "shadow": {
+          "file": "turret-shadow.png",
+          "size": [
+            192,
+            192
+          ],
+          "anchorPx": [
+            96.0,
+            77.0
+          ],
+          "unityPivot": [
+            0.5,
+            0.598958333
+          ],
+          "needsPadding": false
+        }
+      },
+      "layout1017": {
+        "scale": 1,
+        "x": 0.0,
+        "y": -5.0,
+        "w": 66,
+        "h": 92
+      }
+    },
+    "barracks": {
+      "object": "Placement_barracks",
+      "label": "兵营",
+      "id": 2101,
+      "cellId": 1004075,
+      "q": -1,
+      "k": 9,
+      "cellCenterPx": [
+        964.2,
+        1685.413
+      ],
+      "offsetPx": [
+        -3.0,
+        15.0
+      ],
+      "groundPointPx": [
+        961.2,
+        1700.413
+      ],
+      "outsideCell": false,
+      "size": 1.0,
+      "headingDeg": 0.0,
+      "tiltDeg": 48.0,
+      "rootEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "matrixWorld": [
+        [
+          0.4432258605957031,
+          0.0,
+          0.0,
+          -3.2141666412353516
+        ],
+        [
+          0.0,
+          0.4432258605957031,
+          0.0,
+          -9.321919441223145
+        ],
+        [
+          0.0,
+          0.0,
+          0.4432258605957031,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "changedFromApproved": false,
+      "needsRerender": false,
+      "sprites": {
+        "body": {
+          "file": "barracks.png",
+          "size": [
+            113,
+            106
+          ],
+          "anchorPx": [
+            58.0,
+            57.0
+          ],
+          "unityPivot": [
+            0.513274336,
+            0.462264151
+          ],
+          "needsPadding": false
+        },
+        "shadow": {
+          "file": "barracks-shadow.png",
+          "size": [
+            192,
+            192
+          ],
+          "anchorPx": [
+            99.0,
+            81.0
+          ],
+          "unityPivot": [
+            0.515625,
+            0.578125
+          ],
+          "needsPadding": false
+        }
+      },
+      "layout1017": {
+        "scale": 1,
+        "x": -1.5,
+        "y": -4.0,
+        "w": 109,
+        "h": 102
+      }
+    },
+    "factory": {
+      "object": "Placement_factory",
+      "label": "重工厂",
+      "id": 2102,
+      "cellId": 1004106,
+      "q": 1,
+      "k": 9,
+      "cellCenterPx": [
+        1181.3,
+        1685.413
+      ],
+      "offsetPx": [
+        -1.0,
+        12.0
+      ],
+      "groundPointPx": [
+        1180.3,
+        1697.413
+      ],
+      "outsideCell": false,
+      "size": 1.0,
+      "headingDeg": 0.0,
+      "tiltDeg": 48.0,
+      "rootEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "matrixWorld": [
+        [
+          0.45567068457603455,
+          0.0,
+          0.0,
+          1.0461111068725586
+        ],
+        [
+          0.0,
+          0.45567068457603455,
+          0.0,
+          -9.263586044311523
+        ],
+        [
+          0.0,
+          0.0,
+          0.45567068457603455,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "changedFromApproved": false,
+      "needsRerender": false,
+      "sprites": {
+        "body": {
+          "file": "factory.png",
+          "size": [
+            112,
+            117
+          ],
+          "anchorPx": [
+            55.0,
+            71.0
+          ],
+          "unityPivot": [
+            0.491071429,
+            0.393162393
+          ],
+          "needsPadding": false
+        },
+        "shadow": {
+          "file": "factory-shadow.png",
+          "size": [
+            192,
+            192
+          ],
+          "anchorPx": [
+            97.0,
+            84.0
+          ],
+          "unityPivot": [
+            0.505208333,
+            0.5625
+          ],
+          "needsPadding": false
+        }
+      },
+      "layout1017": {
+        "scale": 1,
+        "x": 1.0,
+        "y": -12.5,
+        "w": 108,
+        "h": 113
+      }
+    },
+    "starport": {
+      "object": "Placement_starport",
+      "label": "星港",
+      "id": 2103,
+      "cellId": 1004107,
+      "q": 1,
+      "k": 11,
+      "cellCenterPx": [
+        1181.3,
+        1785.887
+      ],
+      "offsetPx": [
+        -5.0,
+        18.0
+      ],
+      "groundPointPx": [
+        1176.3,
+        1803.887
+      ],
+      "outsideCell": false,
+      "size": 1.0,
+      "headingDeg": 0.0,
+      "tiltDeg": 48.0,
+      "rootEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "matrixWorld": [
+        [
+          0.43380123376846313,
+          0.0,
+          0.0,
+          0.96833336353302
+        ],
+        [
+          0.0,
+          0.43380123376846313,
+          0.0,
+          -11.333913803100586
+        ],
+        [
+          0.0,
+          0.0,
+          0.43380123376846313,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "changedFromApproved": false,
+      "needsRerender": false,
+      "sprites": {
+        "body": {
+          "file": "starport.png",
+          "size": [
+            104,
+            114
+          ],
+          "anchorPx": [
+            53.0,
+            64.0
+          ],
+          "unityPivot": [
+            0.509615385,
+            0.438596491
+          ],
+          "needsPadding": false
+        },
+        "shadow": {
+          "file": "starport-shadow.png",
+          "size": [
+            192,
+            192
+          ],
+          "anchorPx": [
+            101.0,
+            78.0
+          ],
+          "unityPivot": [
+            0.526041667,
+            0.59375
+          ],
+          "needsPadding": false
+        }
+      },
+      "layout1017": {
+        "scale": 1,
+        "x": -1.0,
+        "y": -7.0,
+        "w": 100,
+        "h": 110
+      }
+    }
+  },
+  "combatUnits": {
+    "blue/marauder": {
+      "object": "定位 · 劫掠者 · 下方",
+      "cellId": 1004076,
+      "q": -1,
+      "k": 11,
+      "cellCenterPx": [
+        964.2,
+        1785.887
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        964.2,
+        1785.887
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.006210513412952423,
+        0.0942281037569046,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 65.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/marauder": {
+      "object": "定位 · 劫掠者 · 上方",
+      "cellId": 1004096,
+      "q": 1,
+      "k": -11,
+      "cellCenterPx": [
+        1181.3,
+        680.673
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1181.3,
+        680.673
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.006210513412952423,
+        0.0942281037569046,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 65.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/marine": {
+      "object": "定位 · 陆战队员 · 下方",
+      "cellId": 1004092,
+      "q": 0,
+      "k": 12,
+      "cellCenterPx": [
+        1072.75,
+        1836.124
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1072.75,
+        1836.124
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.013282373547554016,
+        0.0035656504333019257,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 55.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/marine": {
+      "object": "定位 · 陆战队员 · 上方",
+      "cellId": 1004080,
+      "q": 0,
+      "k": -12,
+      "cellCenterPx": [
+        1072.75,
+        630.4359999999999
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1072.75,
+        630.436
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.013282373547554016,
+        0.0035656504333019257,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 55.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/ghost": {
+      "object": "定位 · 幽灵 · 下方",
+      "cellId": 1004060,
+      "q": -2,
+      "k": 10,
+      "cellCenterPx": [
+        855.65,
+        1735.65
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        855.65,
+        1735.65
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.00322320685,
+        0.11104211211,
+        0.0034519136
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 50.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/ghost": {
+      "object": "定位 · 幽灵 · 上方",
+      "cellId": 1004112,
+      "q": 2,
+      "k": -10,
+      "cellCenterPx": [
+        1289.85,
+        730.91
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1289.85,
+        730.91
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.00322320685,
+        0.11104211211,
+        0.0034519136
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 50.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/tank": {
+      "object": "定位 · 攻城坦克 · 下方",
+      "cellId": 1004059,
+      "q": -2,
+      "k": 8,
+      "cellCenterPx": [
+        855.65,
+        1635.176
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        855.65,
+        1635.176
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0,
+        0,
+        0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 76.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/tank": {
+      "object": "定位 · 攻城坦克 · 上方",
+      "cellId": 1004113,
+      "q": 2,
+      "k": -8,
+      "cellCenterPx": [
+        1289.85,
+        831.384
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1289.85,
+        831.384
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0,
+        0,
+        0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 76.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/cyclone": {
+      "object": "定位 · 飓风 · 下方",
+      "cellId": 1004074,
+      "q": -1,
+      "k": 7,
+      "cellCenterPx": [
+        964.2,
+        1584.9389999999999
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        964.2,
+        1584.939
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0,
+        0,
+        0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 66.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/cyclone": {
+      "object": "定位 · 飓风 · 上方",
+      "cellId": 1004098,
+      "q": 1,
+      "k": -7,
+      "cellCenterPx": [
+        1181.3,
+        881.621
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1181.3,
+        881.621
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0,
+        0,
+        0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 66.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/thor": {
+      "object": "定位 · 雷神 · 下方",
+      "cellId": 1004058,
+      "q": -2,
+      "k": 6,
+      "cellCenterPx": [
+        855.65,
+        1534.702
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        855.65,
+        1534.702
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0,
+        0,
+        0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 87.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/thor": {
+      "object": "定位 · 雷神 · 上方",
+      "cellId": 1004114,
+      "q": 2,
+      "k": -6,
+      "cellCenterPx": [
+        1289.85,
+        931.858
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1289.85,
+        931.858
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0,
+        0,
+        0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 87.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/viking": {
+      "object": "定位 · 维京战机 · 下方",
+      "cellId": 1004105,
+      "q": 1,
+      "k": 7,
+      "cellCenterPx": [
+        1181.3,
+        1584.9389999999999
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1181.3,
+        1584.939
+      ],
+      "anchor": "groundProjection",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        -2.130879416870231
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 65.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/viking": {
+      "object": "定位 · 维京战机 · 上方",
+      "cellId": 1004052,
+      "q": -2,
+      "k": -6,
+      "cellCenterPx": [
+        855.65,
+        931.858
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        855.65,
+        931.858
+      ],
+      "anchor": "groundProjection",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        -2.130879416870231
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 65.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/banshee": {
+      "object": "定位 · 女妖 · 下方",
+      "cellId": 1004121,
+      "q": 2,
+      "k": 8,
+      "cellCenterPx": [
+        1289.85,
+        1635.176
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1289.85,
+        1635.176
+      ],
+      "anchor": "groundProjection",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        -2.130879416870231
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 66.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/banshee": {
+      "object": "定位 · 女妖 · 上方",
+      "cellId": 1004051,
+      "q": -2,
+      "k": -8,
+      "cellCenterPx": [
+        855.65,
+        831.384
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        855.65,
+        831.384
+      ],
+      "anchor": "groundProjection",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        -2.130879416870231
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 66.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/battlecruiser": {
+      "object": "定位 · 战列巡航舰 · 下方",
+      "cellId": 1004089,
+      "q": 0,
+      "k": 6,
+      "cellCenterPx": [
+        1072.75,
+        1534.702
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1072.75,
+        1534.702
+      ],
+      "anchor": "groundProjection",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        -2.79421424866
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 98.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/battlecruiser": {
+      "object": "定位 · 战列巡航舰 · 上方",
+      "cellId": 1004084,
+      "q": 0,
+      "k": -4,
+      "cellCenterPx": [
+        1072.75,
+        1032.3319999999999
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1072.75,
+        1032.332
+      ],
+      "anchor": "groundProjection",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        -2.79421424866
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 98.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/scv": {
+      "object": "定位 · SCV · 下方",
+      "cellId": 1004072,
+      "q": -1,
+      "k": 3,
+      "cellCenterPx": [
+        964.2,
+        1383.991
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        964.2,
+        1383.991
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.06
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 51.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/scv": {
+      "object": "定位 · SCV · 上方",
+      "cellId": 1004100,
+      "q": 1,
+      "k": -3,
+      "cellCenterPx": [
+        1181.3,
+        1082.569
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1181.3,
+        1082.569
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.06
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 51.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/mule": {
+      "object": "定位 · 矿骡 · 下方",
+      "cellId": 1004103,
+      "q": 1,
+      "k": 3,
+      "cellCenterPx": [
+        1181.3,
+        1383.991
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1181.3,
+        1383.991
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 64.0,
+      "team": "blue",
+      "changedFromBase": false
+    },
+    "red/mule": {
+      "object": "定位 · 矿骡 · 上方",
+      "cellId": 1004069,
+      "q": -1,
+      "k": -3,
+      "cellCenterPx": [
+        964.2,
+        1082.569
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        964.2,
+        1082.569
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 35.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 64.0,
+      "team": "red",
+      "changedFromBase": false
+    },
+    "blue/300001": {
+      "object": "300001 · 下 · 定位",
+      "cellId": 1004071,
+      "q": -1,
+      "k": 1,
+      "cellCenterPx": [
+        964.2,
+        1283.517
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        964.2,
+        1283.517
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "red/300001": {
+      "object": "300001 · 上 · 定位",
+      "cellId": 1004101,
+      "q": 1,
+      "k": -1,
+      "cellCenterPx": [
+        1181.3,
+        1183.043
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1181.3,
+        1183.043
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "blue/300002": {
+      "object": "300002 · 下 · 定位",
+      "cellId": 1004056,
+      "q": -2,
+      "k": 2,
+      "cellCenterPx": [
+        855.65,
+        1333.754
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        855.65,
+        1333.754
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "red/300002": {
+      "object": "300002 · 上 · 定位",
+      "cellId": 1004116,
+      "q": 2,
+      "k": -2,
+      "cellCenterPx": [
+        1289.85,
+        1132.806
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1289.85,
+        1132.806
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "blue/300003": {
+      "object": "300003 · 下 · 定位",
+      "cellId": 1004025,
+      "q": -4,
+      "k": 2,
+      "cellCenterPx": [
+        638.55,
+        1333.754
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        638.55,
+        1333.754
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "red/300003": {
+      "object": "300003 · 上 · 定位",
+      "cellId": 1004147,
+      "q": 4,
+      "k": -2,
+      "cellCenterPx": [
+        1506.95,
+        1132.806
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1506.95,
+        1132.806
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "blue/300004": {
+      "object": "300004 · 下 · 定位",
+      "cellId": 1004042,
+      "q": -3,
+      "k": 5,
+      "cellCenterPx": [
+        747.1,
+        1484.465
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        747.1,
+        1484.465
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "red/300004": {
+      "object": "300004 · 上 · 定位",
+      "cellId": 1004130,
+      "q": 3,
+      "k": -5,
+      "cellCenterPx": [
+        1398.4,
+        982.095
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1398.4,
+        982.095
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "blue/300005": {
+      "object": "300005 · 下 · 定位",
+      "cellId": 1004102,
+      "q": 1,
+      "k": 1,
+      "cellCenterPx": [
+        1181.3,
+        1283.517
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1181.3,
+        1283.517
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "red/300005": {
+      "object": "300005 · 上 · 定位",
+      "cellId": 1004070,
+      "q": -1,
+      "k": -1,
+      "cellCenterPx": [
+        964.2,
+        1183.043
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        964.2,
+        1183.043
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "blue/300006": {
+      "object": "300006 · 下 · 定位",
+      "cellId": 1004118,
+      "q": 2,
+      "k": 2,
+      "cellCenterPx": [
+        1289.85,
+        1333.754
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1289.85,
+        1333.754
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "red/300006": {
+      "object": "300006 · 上 · 定位",
+      "cellId": 1004054,
+      "q": -2,
+      "k": -2,
+      "cellCenterPx": [
+        855.65,
+        1132.806
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        855.65,
+        1132.806
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "blue/300007": {
+      "object": "300007 · 下 · 定位",
+      "cellId": 1004149,
+      "q": 4,
+      "k": 2,
+      "cellCenterPx": [
+        1506.95,
+        1333.754
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1506.95,
+        1333.754
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "red/300007": {
+      "object": "300007 · 上 · 定位",
+      "cellId": 1004023,
+      "q": -4,
+      "k": -2,
+      "cellCenterPx": [
+        638.55,
+        1132.806
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        638.55,
+        1132.806
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "blue/300008": {
+      "object": "300008 · 下 · 定位",
+      "cellId": 1004135,
+      "q": 3,
+      "k": 5,
+      "cellCenterPx": [
+        1398.4,
+        1484.465
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        1398.4,
+        1484.465
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    },
+    "red/300008": {
+      "object": "300008 · 上 · 定位",
+      "cellId": 1004037,
+      "q": -3,
+      "k": -5,
+      "cellCenterPx": [
+        747.1,
+        982.095
+      ],
+      "offsetPx": [
+        0.0,
+        -0.0
+      ],
+      "groundPointPx": [
+        747.1,
+        982.095
+      ],
+      "anchor": "feet",
+      "size": 1.0,
+      "scaleXYZ": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "headingDeg": 0.0,
+      "tiltDeg": 32.0,
+      "sourceGround": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outsideCell": false,
+      "shadowDiameterPx": 180.0,
+      "team": "neutral",
+      "changedFromBase": false
+    }
+  },
+  "sourceBlend": "异星军团-战场3D转2D预览.blend"
+}
